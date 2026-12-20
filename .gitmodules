@@ -1,0 +1,3 @@
+[submodule "day-10"]
+	path = day-10
+	url = https://github.com/awohot1/day-10.git
